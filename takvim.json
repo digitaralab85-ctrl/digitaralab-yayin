@@ -1,5 +1,6 @@
 {
   "aciklama": "durum: beklemede | onayli | yayinlandi | hata. Yalnızca 'onayli' öğeler yayınlanır. Saatler İstanbul saati.",
+  "duraklat": "Kurulum sürüyor: IG_TOKEN ve IG_ID girilince kaldırılacak.",
   "paket": "",
   "ogeler": []
 }

@@ -191,8 +191,6 @@ def one_cikan_hatirlat(o):
 
 
 def main():
-    if not KURU and (not TOKEN or not IG_ID):
-        sys.exit("IG_TOKEN / IG_ID eksik")
     simdi = (datetime.fromisoformat(os.environ["SIMDI"]).replace(tzinfo=IST)
              if os.environ.get("SIMDI") else datetime.now(IST))
     with open("takvim.json", encoding="utf-8") as f:
@@ -200,6 +198,8 @@ def main():
     if takvim.get("duraklat") and not SADECE_ID:
         log(f"Yayın duraklatıldı: {takvim['duraklat']}")
         return
+    if not KURU and (not TOKEN or not IG_ID):
+        sys.exit("IG_TOKEN / IG_ID eksik")
     if not KURU:
         hesap_kaydet(simdi)
 
