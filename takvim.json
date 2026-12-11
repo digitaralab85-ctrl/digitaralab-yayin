@@ -35,15 +35,14 @@
     {
       "id": "2026-12-11-hikaye-3",
       "tarih": "2026-12-11",
-      "saat": "15:32",
+      "saat": "15:40",
       "tur": "STORIES",
       "dosyalar": [
         "2026-12-12_2026-12-20/2026-12-11_hikaye_reklam.jpg"
       ],
       "aciklama": "",
-      "durum": "hata",
-      "one_cikan": "Reklam",
-      "hata": "POST https://graph.facebook.com/17841444921867198/media_publish -> HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"18.095.813.570.497.396 kodlu medya bulunamıyor.\",\"error_user_title\":\"Medya Bulunamadı\",\"fbtrace_id\":\"AWL3ooNhul11JC5QCEJuh4k\"}}"
+      "durum": "onayli",
+      "one_cikan": "Reklam"
     },
     {
       "id": "2026-12-11-hikaye-4",
