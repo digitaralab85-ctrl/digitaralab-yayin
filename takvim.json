@@ -3,6 +3,66 @@
   "paket": "DigitaraLab_Instagram_2026-12-12_2026-12-20",
   "ogeler": [
     {
+      "id": "2026-12-11-hikaye-1",
+      "tarih": "2026-12-11",
+      "saat": "15:40",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-12_2026-12-20/2026-12-11_hikaye_biz.jpg"
+      ],
+      "aciklama": "",
+      "durum": "onayli",
+      "one_cikan": "Biz"
+    },
+    {
+      "id": "2026-12-11-hikaye-2",
+      "tarih": "2026-12-11",
+      "saat": "15:41",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-12_2026-12-20/2026-12-11_hikaye_yazilim.jpg"
+      ],
+      "aciklama": "",
+      "durum": "onayli",
+      "one_cikan": "Yazılım"
+    },
+    {
+      "id": "2026-12-11-hikaye-3",
+      "tarih": "2026-12-11",
+      "saat": "15:42",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-12_2026-12-20/2026-12-11_hikaye_reklam.jpg"
+      ],
+      "aciklama": "",
+      "durum": "onayli",
+      "one_cikan": "Reklam"
+    },
+    {
+      "id": "2026-12-11-hikaye-4",
+      "tarih": "2026-12-11",
+      "saat": "15:43",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-12_2026-12-20/2026-12-11_hikaye_ai.jpg"
+      ],
+      "aciklama": "",
+      "durum": "onayli",
+      "one_cikan": "Yapay Zekâ"
+    },
+    {
+      "id": "2026-12-11-hikaye-5",
+      "tarih": "2026-12-11",
+      "saat": "15:44",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-12_2026-12-20/2026-12-11_hikaye_iletisim.jpg"
+      ],
+      "aciklama": "",
+      "durum": "onayli",
+      "one_cikan": "İletişim"
+    },
+    {
       "id": "2026-12-12-gonderi",
       "tarih": "2026-12-12",
       "saat": "10:30",
