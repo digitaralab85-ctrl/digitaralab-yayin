@@ -1,5 +1,135 @@
 {
   "aciklama": "durum: beklemede | onayli | yayinlandi | hata. Yalnızca 'onayli' öğeler yayınlanır. Saatler İstanbul saati.",
-  "paket": "",
-  "ogeler": []
+  "paket": "DigitaraLab_Instagram_2026-12-12_2026-12-20",
+  "ogeler": [
+    {
+      "id": "2026-12-12-gonderi",
+      "tarih": "2026-12-12",
+      "saat": "10:30",
+      "tur": "IMAGE",
+      "dosyalar": [
+        "2026-12-12_2026-12-20/gonderi1_tanitim.jpg"
+      ],
+      "aciklama": "Merhaba Instagram 👋\n\nBiz DigitaraLab. İşletmelere özel yazılım geliştiriyor, reklam filmi çekiyor ve rutin işleri yapay zekâ ajanlarıyla hızlandırıyoruz.\n\nKendi ürünümüz DigiPark sahada her gün çalışıyor. Sıradaki sizin projeniz olsun.\n\n👉 Ücretsiz ön görüşme için profildeki WhatsApp linki\n👉 Ya da yoruma TEKLİF yazın\n\n#yazılım #yapayzeka #reklamfilmi #dijitaldönüşüm #claude",
+      "durum": "beklemede",
+      "konu": "Tanıtım gönderisi"
+    },
+    {
+      "id": "2026-12-12-karusel",
+      "tarih": "2026-12-12",
+      "saat": "13:30",
+      "tur": "CAROUSEL",
+      "dosyalar": [
+        "2026-12-12_2026-12-20/gonderi2_1.jpg",
+        "2026-12-12_2026-12-20/gonderi2_2.jpg",
+        "2026-12-12_2026-12-20/gonderi2_3.jpg",
+        "2026-12-12_2026-12-20/gonderi2_4.jpg"
+      ],
+      "aciklama": "3 hizmet, tek ekip 🧩\n\n1️⃣ Firmanıza özel yazılım: CRM, rezervasyon, ödeme, mobil + web\n2️⃣ Reklam filmi ve video: senaryo, çekim, seslendirme, kurgu\n3️⃣ Yapay zekâ ajanları: teklif, e-posta, rapor işleri Claude ile dakikalar içinde\n\nHangisi işinize yarar? Yoruma YAZILIM, REKLAM ya da CLAUDE yazın, size özel örnek gönderelim.\n\n#özelyazılım #reklamfilmi #yapayzekaajanı #claude #işletme",
+      "durum": "beklemede",
+      "konu": "Hizmetler karuseli"
+    },
+    {
+      "id": "2026-12-13-gonderi",
+      "tarih": "2026-12-13",
+      "saat": "13:30",
+      "tur": "IMAGE",
+      "dosyalar": [
+        "2026-12-12_2026-12-20/gonderi3_digipark.jpg"
+      ],
+      "aciklama": "DigiPark'ı biz yaptık 🛝\n\nOyun parkları için giriş-çıkış, ödeme, doğum günü teklifi ve veli takibi tek ekranda. Defterle yürüyen işler artık telefondan yönetiliyor.\n\nSizin sektörünüzde de defterle, Excel'le yürüyen bir iş varsa uygulamaya dönüştürebiliriz.\n\n👉 Yoruma YAZILIM yazın\n@digipark_app\n\n#mobiluygulama #özelyazılım #oyunparkı #dijitaldönüşüm",
+      "durum": "beklemede",
+      "konu": "DigiPark vakası"
+    },
+    {
+      "id": "2026-12-14-reel",
+      "tarih": "2026-12-14",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-12_2026-12-20/R1_biz-kimiz.mp4"
+      ],
+      "kapak": "2026-12-12_2026-12-20/R1_biz-kimiz_kapak.jpg",
+      "aciklama": "Biz DigitaraLab 👋\n\nÖzel yazılım, reklam filmi ve yapay zekâ ajanları: işletmenizin dijital işlerini tek ekipte topluyoruz. Kendi ürünümüz DigiPark her gün sahada çalışıyor.\n\nYoruma TEKLİF yazın, DM'den dönelim.\n\n👉 Ücretsiz ön görüşme: profildeki WhatsApp linki\n👉 digitaralab.github.io\n\n#yazılım #yapayzeka #reklamfilmi #dijitaldönüşüm",
+      "durum": "beklemede",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "06_lofi-guitar-jazz.mp3",
+        "metin": "Biz DigitaraLab'iz. İşletmelere özel yazılım geliştiriyor, reklam filmi çekiyor ve rutin işleri yapay zekâ ajanlarına devrediyoruz. Kendi uygulamamız DigiPark her gün sahada çalışıyor. Ücretsiz ön görüşme için yoruma TEKLİF yazın."
+      },
+      "konu": "R1_biz-kimiz"
+    },
+    {
+      "id": "2026-12-15-reel",
+      "tarih": "2026-12-15",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-12_2026-12-20/R2_excelden-uygulamaya.mp4"
+      ],
+      "kapak": "2026-12-12_2026-12-20/R2_excelden-uygulamaya_kapak.jpg",
+      "aciklama": "İşiniz hâlâ defterde ya da Excel'de mi? 📒\n\nSize özel bir uygulamaya çeviriyoruz: telefon, tablet ve bilgisayarda aynı ekran, ekip aynı veriyi anlık görür.\n\nYoruma YAZILIM yazın, size uygun bir örnek gönderelim.\n\n👉 Ücretsiz ön görüşme: profildeki WhatsApp linki\n👉 digitaralab.github.io\n\n#özelyazılım #mobiluygulama #işletme #excel",
+      "durum": "beklemede",
+      "seslendirme": {
+        "ses": "Kore",
+        "muzik": "05_soft-jazz-ingenuity.mp3",
+        "metin": "Bütün işiniz hâlâ bir defterde ya da Excel dosyasında mı? Biz onu, ekibinizin telefondan kullandığı size özel bir uygulamaya çeviriyoruz. Herkes aynı veriyi anında görüyor. Nasıl olduğunu görmek için yoruma YAZILIM yazın."
+      },
+      "konu": "R2_excelden-uygulamaya"
+    },
+    {
+      "id": "2026-12-16-reel",
+      "tarih": "2026-12-16",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-12_2026-12-20/R3_reklam-filmi.mp4"
+      ],
+      "kapak": "2026-12-12_2026-12-20/R3_reklam-filmi_kapak.jpg",
+      "aciklama": "Markanızı 15 saniyede anlatın 🎬\n\nSenaryo, çekim, seslendirme ve kurgu tek ekipte. Reels ve hikaye formatında reklam filmleri.\n\nYoruma REKLAM yazın, örneklerimizi DM'den gönderelim.\n\n👉 Ücretsiz ön görüşme: profildeki WhatsApp linki\n👉 digitaralab.github.io\n\n#reklamfilmi #videoprodüksiyon #reels #marka",
+      "durum": "beklemede",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "07_jazzy-lounge-cafe.mp3",
+        "metin": "Markanızı on beş saniyede anlatan reklam filmleri hazırlıyoruz. Senaryo, çekim, seslendirme ve kurgu tek ekipte. Markanıza özel reklam filmi için yoruma REKLAM yazın."
+      },
+      "konu": "R3_reklam-filmi"
+    },
+    {
+      "id": "2026-12-17-reel",
+      "tarih": "2026-12-17",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-12_2026-12-20/R4_claude-ile-tanisin.mp4"
+      ],
+      "kapak": "2026-12-12_2026-12-20/R4_claude-ile-tanisin_kapak.jpg",
+      "aciklama": "Her gün aynı e-postaları mı yazıyorsunuz? ✉️\n\nClaude ile teklif, e-posta ve rapor işleri dakikalara iniyor. Ekibinizi Claude'la tanıştırıyor, işinize göre kuruyoruz.\n\nYoruma CLAUDE yazın.\n\n👉 Ücretsiz ön görüşme: profildeki WhatsApp linki\n👉 digitaralab.github.io\n\n#claude #yapayzeka #yapayzekaajanı #verimlilik",
+      "durum": "beklemede",
+      "seslendirme": {
+        "ses": "Kore",
+        "muzik": "01_rhodes-loop.mp3",
+        "metin": "Her gün aynı e-postaları, aynı teklifleri mi yazıyorsunuz? Claude adlı yapay zekâ bunu sizin üslubunuzla saniyeler içinde yapıyor. Ekibinizi Claude'la tanıştırıyor, sizin işinize göre kuruyoruz. Yoruma CLAUDE yazın."
+      },
+      "konu": "R4_claude-ile-tanisin"
+    },
+    {
+      "id": "2026-12-18-reel",
+      "tarih": "2026-12-18",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-12_2026-12-20/R5_digipark-hikayesi.mp4"
+      ],
+      "kapak": "2026-12-12_2026-12-20/R5_digipark-hikayesi_kapak.jpg",
+      "aciklama": "DigiPark'ı biz yaptık 🛝\n\nBir oyun parkı her şeyi deftere yazıyordu. Şimdi giriş-çıkış, ödeme ve doğum günü teklifi tek ekranda. @digipark_app\n\nSizin sektörünüz için de yapabiliriz: yoruma YAZILIM yazın.\n\n👉 Ücretsiz ön görüşme: profildeki WhatsApp linki\n👉 digitaralab.github.io\n\n#özelyazılım #oyunparkı #mobiluygulama",
+      "durum": "beklemede",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "02_background-music.mp3",
+        "metin": "Bir oyun parkı her şeyi deftere yazıyordu. Biz ona DigiPark'ı yaptık: giriş çıkış, ödeme, doğum günü teklifi, hepsi tek ekranda. Sizin sektörünüze de böyle bir uygulama yapabiliriz. Yoruma YAZILIM yazın."
+      },
+      "konu": "R5_digipark-hikayesi"
+    }
+  ]
 }
