@@ -11,8 +11,11 @@
         "2026-12-12_2026-12-20/2026-12-11_hikaye_biz.jpg"
       ],
       "aciklama": "",
-      "durum": "onayli",
-      "one_cikan": "Biz"
+      "durum": "yayinlandi",
+      "one_cikan": "Biz",
+      "medya_id": "17918590968579725",
+      "link": "https://www.instagram.com/stories/digitara_lab/4049789337981443688",
+      "yayin_zamani": "2026-12-11 15:35"
     },
     {
       "id": "2026-12-11-hikaye-2",
@@ -23,8 +26,11 @@
         "2026-12-12_2026-12-20/2026-12-11_hikaye_yazilim.jpg"
       ],
       "aciklama": "",
-      "durum": "onayli",
-      "one_cikan": "Yazılım"
+      "durum": "yayinlandi",
+      "one_cikan": "Yazılım",
+      "medya_id": "17870367249680508",
+      "link": "https://www.instagram.com/stories/digitara_lab/4049789501492180862",
+      "yayin_zamani": "2026-12-11 15:35"
     },
     {
       "id": "2026-12-11-hikaye-3",
@@ -35,8 +41,9 @@
         "2026-12-12_2026-12-20/2026-12-11_hikaye_reklam.jpg"
       ],
       "aciklama": "",
-      "durum": "onayli",
-      "one_cikan": "Reklam"
+      "durum": "hata",
+      "one_cikan": "Reklam",
+      "hata": "POST https://graph.facebook.com/17841444921867198/media_publish -> HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"18.095.813.570.497.396 kodlu medya bulunamıyor.\",\"error_user_title\":\"Medya Bulunamadı\",\"fbtrace_id\":\"AWL3ooNhul11JC5QCEJuh4k\"}}"
     },
     {
       "id": "2026-12-11-hikaye-4",
@@ -47,8 +54,11 @@
         "2026-12-12_2026-12-20/2026-12-11_hikaye_ai.jpg"
       ],
       "aciklama": "",
-      "durum": "onayli",
-      "one_cikan": "Yapay Zekâ"
+      "durum": "yayinlandi",
+      "one_cikan": "Yapay Zekâ",
+      "medya_id": "17974192328963441",
+      "link": "https://www.instagram.com/stories/digitara_lab/4049789614579013568",
+      "yayin_zamani": "2026-12-11 15:36"
     },
     {
       "id": "2026-12-11-hikaye-5",
@@ -59,8 +69,11 @@
         "2026-12-12_2026-12-20/2026-12-11_hikaye_iletisim.jpg"
       ],
       "aciklama": "",
-      "durum": "onayli",
-      "one_cikan": "İletişim"
+      "durum": "yayinlandi",
+      "one_cikan": "İletişim",
+      "medya_id": "18136951969706267",
+      "link": "https://www.instagram.com/stories/digitara_lab/4049789785463332090",
+      "yayin_zamani": "2026-12-11 15:36"
     },
     {
       "id": "2026-12-12-gonderi",
