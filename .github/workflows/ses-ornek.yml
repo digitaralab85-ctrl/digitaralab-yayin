@@ -1,0 +1,58 @@
+name: Ses örneği (Gemini TTS + müzik)
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "medya dalındaki video yolu"
+        default: "2026-11-30_2026-12-06/2026-11-30_Pzt_Reel-R1_Hizli-arama.mp4"
+      metin:
+        description: "Seslendirme metni"
+        default: "Her gün aynı e-postaları mı yazıyorsunuz? DigitaraLab olarak ekibinizi Claude ile tanıştırıyor, rutin işleri yapay zekâ ajanlarına devrediyoruz."
+      ses:
+        description: "Ses adı (Kore, Charon...)"
+        default: "Kore"
+      muzikler:
+        description: "muzik/ içindeki dosyalar (boşlukla) ya da 'hepsi'"
+        default: "hepsi"
+      seviye:
+        description: "Müzik seviyesi (0.1–0.6)"
+        default: "0.38"
+
+permissions:
+  contents: write
+
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kurulum
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Seslendir ve karıştır
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          VIDEO: ${{ inputs.video }}
+          METIN: ${{ inputs.metin }}
+          SES: ${{ inputs.ses }}
+          MUZIKLER: ${{ inputs.muzikler }}
+          SEVIYE: ${{ inputs.seviye }}
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          curl -sSL -o /tmp/video.mp4 "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/medya/${VIDEO}"
+          python3 seslendir.py "$SES" /tmp/ses.wav "$METIN"
+          [ "$MUZIKLER" = "hepsi" ] && MUZIKLER=$(cd muzik && ls *.mp3)
+          for m in $MUZIKLER; do
+            python3 karistir.py /tmp/video.mp4 /tmp/ses.wav "muzik/$m" "out/ornek_${SES}_${m%.mp3}.mp4" "$SEVIYE"
+          done
+          python3 karistir.py /tmp/video.mp4 /tmp/ses.wav - "out/ornek_${SES}_muziksiz.mp4"
+          ls -la out
+      - name: ornek-ses dalına koy
+        run: |
+          cd out
+          git init -q -b ornek-ses
+          git config user.name "digitaralab-yayin-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Ses + müzik örnekleri"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ornek-ses
