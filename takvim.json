@@ -134,7 +134,7 @@
         "2026-12-14_2026-12-20/2026-12-14_hikaye_soru.jpg"
       ],
       "aciklama": "",
-      "durum": "beklemede"
+      "durum": "onayli"
     },
     {
       "id": "2026-12-14-reel",
@@ -163,7 +163,7 @@
         "2026-12-14_2026-12-20/2026-12-15_hikaye_ajan.jpg"
       ],
       "aciklama": "",
-      "durum": "beklemede"
+      "durum": "onayli"
     },
     {
       "id": "2026-12-15-karusel",
@@ -179,7 +179,7 @@
         "2026-12-14_2026-12-20/2026-12-15_karusel_ajan_6.jpg"
       ],
       "aciklama": "Yapay zekâ ajanı tam olarak ne yapar? 🤖\n\nHer gün aynı adımlarla yapılan işleri öğrenir, taslağı hazırlar; son kararı her zaman ekibiniz verir.\nTeklif ve e-posta taslakları, toplantı özetleri, sipariş ve satış raporları, müşteri sorularına ilk yanıt...\n\nHangi yapay zekâ? Claude, ChatGPT ya da size uygun olan. Seçimi işinize göre birlikte yaparız.\n\nSektörünüze özel ajan için yoruma AJAN yazın, size örnek gönderelim.\n\n#yapayzeka #yapayzekaajanı #otomasyon #işletme #verimlilik",
-      "durum": "beklemede"
+      "durum": "onayli"
     },
     {
       "id": "2026-12-15-reel",
@@ -208,7 +208,7 @@
         "2026-12-14_2026-12-20/2026-12-16_hikaye_reklam.jpg"
       ],
       "aciklama": "",
-      "durum": "beklemede"
+      "durum": "onayli"
     },
     {
       "id": "2026-12-16-reel",
@@ -237,7 +237,7 @@
         "2026-12-14_2026-12-20/2026-12-17_hikaye_secim.jpg"
       ],
       "aciklama": "",
-      "durum": "beklemede"
+      "durum": "onayli"
     },
     {
       "id": "2026-12-17-karusel",
@@ -253,7 +253,7 @@
         "2026-12-14_2026-12-20/2026-12-17_karusel_yazilim_6.jpg"
       ],
       "aciklama": "Hazır program mı, özel yazılım mı? 🧩\n\nHazır program; işiniz sektördeki herkesle aynı ilerliyorsa yeterli olabilir.\nExcel, defter ve WhatsApp arasında kayboluyorsanız, programın size uyması gerekiyorsa özel yazılım zamanı gelmiştir.\n\nGerçek örnek: oyun parkları için kendi ürünümüz DigiPark (@digipark_app).\n\nÖnce işleyişinizi dinleyelim. Yoruma YAZILIM yazın, size ulaşalım.\n\n#özelyazılım #yazılım #dijitaldönüşüm #işletme #mobiluygulama",
-      "durum": "beklemede"
+      "durum": "onayli"
     },
     {
       "id": "2026-12-17-reel",
@@ -282,7 +282,7 @@
         "2026-12-14_2026-12-20/2026-12-18_hikaye_yazilim.jpg"
       ],
       "aciklama": "",
-      "durum": "beklemede"
+      "durum": "onayli"
     },
     {
       "id": "2026-12-18-reel",
@@ -311,7 +311,7 @@
         "2026-12-14_2026-12-20/2026-12-19_hikaye_digipark.jpg"
       ],
       "aciklama": "",
-      "durum": "beklemede"
+      "durum": "onayli"
     },
     {
       "id": "2026-12-19-gonderi",
@@ -322,7 +322,7 @@
         "2026-12-14_2026-12-20/2026-12-19_gonderi_surec.jpg"
       ],
       "aciklama": "Bir projeye böyle başlıyoruz 👇\n\n1️⃣ Dinleriz: işleyişinizi ve sorunu yerinde öğreniriz\n2️⃣ Gösteririz: kısa sürede tıklanabilir bir ilk sürüm\n3️⃣ Birlikte deneriz: ekibinizle gerçek işte test\n4️⃣ Yanınızdayız: kurulum, eğitim ve destek\n\nÜcretsiz ön görüşme için yoruma TEKLİF yazın ya da profildeki WhatsApp linkine dokunun.\n\n#özelyazılım #yapayzeka #reklamfilmi #dijitalajans #işletme",
-      "durum": "beklemede"
+      "durum": "onayli"
     },
     {
       "id": "2026-12-20-hikaye",
@@ -333,7 +333,97 @@
         "2026-12-14_2026-12-20/2026-12-20_hikaye_teklif.jpg"
       ],
       "aciklama": "",
-      "durum": "beklemede"
+      "durum": "onayli"
+    },
+    {
+      "id": "2026-12-21-reel",
+      "tarih": "2026-12-21",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-21_2026-12-27/R6_verileriniz-konussun.mp4"
+      ],
+      "kapak": "2026-12-21_2026-12-27/R6_verileriniz-konussun_kapak.jpg",
+      "aciklama": "Verileriniz konuşsun 📊\n\nSatış, stok, müşteri... Veriniz her gün büyüyor ama okumaya vakit kalmıyor. Yapay zekâ ajanı sizin için okur, her sabah kısa bir özet hazırlar.\n\nHangi yapay zekâ? Claude, ChatGPT ya da size uygun olan.\n\nYoruma AJAN yazın, size örnek gönderelim.\n\n#yapayzeka #yapayzekaajanı #veri #işletme #otomasyon",
+      "durum": "onayli",
+      "seslendirme": {
+        "ses": "Kore",
+        "muzik": "03_i-quit.mp3",
+        "metin": "Satış, stok, müşteri: veriniz her gün büyüyor. Yapay zekâ ajanı onu sizin için okur ve her sabah kısa bir özet hazırlar. Yoruma AJAN yazın."
+      },
+      "konu": "R6_verileriniz-konussun"
+    },
+    {
+      "id": "2026-12-22-reel",
+      "tarih": "2026-12-22",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-21_2026-12-27/R7_magazada-stok.mp4"
+      ],
+      "kapak": "2026-12-21_2026-12-27/R7_magazada-stok_kapak.jpg",
+      "aciklama": "Satış anında, stok güncel 🛍️\n\nMağazanızda bir ürün satıldığında stok kendiliğinden güncellenir. Tablette, telefonda ve bilgisayarda aynı rakam.\n\nMağazanıza özel yazılım için yoruma YAZILIM yazın.\n\n👉 digitaralab.github.io\n\n#özelyazılım #perakende #stoktakibi #mağaza #işletme",
+      "durum": "onayli",
+      "seslendirme": {
+        "ses": "Kore",
+        "muzik": "04_grace-under-pressure.mp3",
+        "metin": "Mağazanızda bir ürün satıldığı anda stoğunuz kendiliğinden güncellensin. Tablette, telefonda ve bilgisayarda aynı rakam. Mağazanıza özel yazılım için yoruma YAZILIM yazın."
+      },
+      "konu": "R7_magazada-stok"
+    },
+    {
+      "id": "2026-12-23-reel",
+      "tarih": "2026-12-23",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-21_2026-12-27/R8_reklama-ses.mp4"
+      ],
+      "kapak": "2026-12-21_2026-12-27/R8_reklama-ses_kapak.jpg",
+      "aciklama": "İyi bir reklamın yarısı doğru sestir 🎙️\n\nSeslendirme, müzik ve kurgu tek ekipte. Markanıza özel reklam filmini senaryodan teslime kadar biz hazırlıyoruz.\n\nYoruma REKLAM yazın, size örneklerimizi gönderelim.\n\n#reklamfilmi #seslendirme #videoprodüksiyon #marka #reels",
+      "durum": "onayli",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "06_lofi-guitar-jazz.mp3",
+        "metin": "İyi bir reklamın yarısı doğru sestir. Seslendirme, müzik ve kurgu tek ekipte. Markanıza özel reklam filmi için yoruma REKLAM yazın."
+      },
+      "konu": "R8_reklama-ses"
+    },
+    {
+      "id": "2026-12-24-reel",
+      "tarih": "2026-12-24",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-21_2026-12-27/R9_depoda-stok.mp4"
+      ],
+      "kapak": "2026-12-21_2026-12-27/R9_depoda-stok_kapak.jpg",
+      "aciklama": "Stok bitmeden haberiniz olsun 📦\n\nEkibiniz kolileri telefonla okutur, sayı anında sisteme düşer. Stok azalınca yapay zekâ ajanı sizi uyarır ve sipariş taslağını hazırlar.\n\nYoruma AJAN yazın, deponuza nasıl uyarlanır anlatalım.\n\n#yapayzeka #depo #stoktakibi #otomasyon #işletme",
+      "durum": "onayli",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "01_rhodes-loop.mp3",
+        "metin": "Ekibiniz kolileri telefonla okutur, sayı anında sisteme düşer. Stok azalınca yapay zekâ ajanı sizi uyarır ve sipariş taslağını hazırlar. Yoruma AJAN yazın."
+      },
+      "konu": "R9_depoda-stok"
+    },
+    {
+      "id": "2026-12-25-reel",
+      "tarih": "2026-12-25",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-21_2026-12-27/R10_mutfaga-siparis.mp4"
+      ],
+      "kapak": "2026-12-21_2026-12-27/R10_mutfaga-siparis_kapak.jpg",
+      "aciklama": "Sipariş mutfağa anında düşer 🍳\n\nGarsonun aldığı sipariş saniyesinde mutfak ekranında. Fiş kaybolmaz, sipariş karışmaz.\n\nRestoranınıza özel sistem için yoruma YAZILIM yazın.\n\n👉 digitaralab.github.io\n\n#restoran #özelyazılım #restoranyönetimi #mutfak #işletme",
+      "durum": "onayli",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "05_soft-jazz-ingenuity.mp3",
+        "metin": "Garsonun aldığı sipariş saniyesinde mutfak ekranına düşsün. Fiş kaybolmaz, sipariş karışmaz. Restoranınıza özel sistem için yoruma YAZILIM yazın."
+      },
+      "konu": "R10_mutfaga-siparis"
     }
   ]
 }
