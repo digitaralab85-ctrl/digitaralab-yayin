@@ -126,6 +126,17 @@
       "yayin_zamani": "2026-12-13 13:31"
     },
     {
+      "id": "2026-12-14-hikaye",
+      "tarih": "2026-12-14",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-14_hikaye_soru.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
+    },
+    {
       "id": "2026-12-14-reel",
       "tarih": "2026-12-14",
       "saat": "13:30",
@@ -142,6 +153,33 @@
         "metin": "Biz DigitaraLab'iz. İşletmelere özel yazılım geliştiriyor, reklam filmi çekiyor ve rutin işleri yapay zekâ ajanlarına devrediyoruz. Kendi uygulamamız DigiPark her gün sahada çalışıyor. Ücretsiz ön görüşme için yoruma TEKLİF yazın."
       },
       "konu": "R1_biz-kimiz"
+    },
+    {
+      "id": "2026-12-15-hikaye",
+      "tarih": "2026-12-15",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-15_hikaye_ajan.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
+    },
+    {
+      "id": "2026-12-15-karusel",
+      "tarih": "2026-12-15",
+      "saat": "10:30",
+      "tur": "CAROUSEL",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-15_karusel_ajan_1.jpg",
+        "2026-12-14_2026-12-20/2026-12-15_karusel_ajan_2.jpg",
+        "2026-12-14_2026-12-20/2026-12-15_karusel_ajan_3.jpg",
+        "2026-12-14_2026-12-20/2026-12-15_karusel_ajan_4.jpg",
+        "2026-12-14_2026-12-20/2026-12-15_karusel_ajan_5.jpg",
+        "2026-12-14_2026-12-20/2026-12-15_karusel_ajan_6.jpg"
+      ],
+      "aciklama": "Yapay zekâ ajanı tam olarak ne yapar? 🤖\n\nHer gün aynı adımlarla yapılan işleri öğrenir, taslağı hazırlar; son kararı her zaman ekibiniz verir.\nTeklif ve e-posta taslakları, toplantı özetleri, sipariş ve satış raporları, müşteri sorularına ilk yanıt...\n\nHangi yapay zekâ? Claude, ChatGPT ya da size uygun olan. Seçimi işinize göre birlikte yaparız.\n\nSektörünüze özel ajan için yoruma AJAN yazın, size örnek gönderelim.\n\n#yapayzeka #yapayzekaajanı #otomasyon #işletme #verimlilik",
+      "durum": "beklemede"
     },
     {
       "id": "2026-12-15-reel",
@@ -162,6 +200,17 @@
       "konu": "R2_excelden-uygulamaya"
     },
     {
+      "id": "2026-12-16-hikaye",
+      "tarih": "2026-12-16",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-16_hikaye_reklam.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
+    },
+    {
       "id": "2026-12-16-reel",
       "tarih": "2026-12-16",
       "saat": "13:30",
@@ -178,6 +227,33 @@
         "metin": "Markanızı on beş saniyede anlatan reklam filmleri hazırlıyoruz. Senaryo, çekim, seslendirme ve kurgu tek ekipte. Markanıza özel reklam filmi için yoruma REKLAM yazın."
       },
       "konu": "R3_reklam-filmi"
+    },
+    {
+      "id": "2026-12-17-hikaye",
+      "tarih": "2026-12-17",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-17_hikaye_secim.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
+    },
+    {
+      "id": "2026-12-17-karusel",
+      "tarih": "2026-12-17",
+      "saat": "10:30",
+      "tur": "CAROUSEL",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-17_karusel_yazilim_1.jpg",
+        "2026-12-14_2026-12-20/2026-12-17_karusel_yazilim_2.jpg",
+        "2026-12-14_2026-12-20/2026-12-17_karusel_yazilim_3.jpg",
+        "2026-12-14_2026-12-20/2026-12-17_karusel_yazilim_4.jpg",
+        "2026-12-14_2026-12-20/2026-12-17_karusel_yazilim_5.jpg",
+        "2026-12-14_2026-12-20/2026-12-17_karusel_yazilim_6.jpg"
+      ],
+      "aciklama": "Hazır program mı, özel yazılım mı? 🧩\n\nHazır program; işiniz sektördeki herkesle aynı ilerliyorsa yeterli olabilir.\nExcel, defter ve WhatsApp arasında kayboluyorsanız, programın size uyması gerekiyorsa özel yazılım zamanı gelmiştir.\n\nGerçek örnek: oyun parkları için kendi ürünümüz DigiPark (@digipark_app).\n\nÖnce işleyişinizi dinleyelim. Yoruma YAZILIM yazın, size ulaşalım.\n\n#özelyazılım #yazılım #dijitaldönüşüm #işletme #mobiluygulama",
+      "durum": "beklemede"
     },
     {
       "id": "2026-12-17-reel",
@@ -198,6 +274,17 @@
       "konu": "R4_claude-ile-tanisin"
     },
     {
+      "id": "2026-12-18-hikaye",
+      "tarih": "2026-12-18",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-18_hikaye_yazilim.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
+    },
+    {
       "id": "2026-12-18-reel",
       "tarih": "2026-12-18",
       "saat": "13:30",
@@ -214,6 +301,39 @@
         "metin": "Bir oyun parkı her şeyi deftere yazıyordu. Biz ona DigiPark'ı yaptık: giriş çıkış, ödeme, doğum günü teklifi, hepsi tek ekranda. Sizin sektörünüze de böyle bir uygulama yapabiliriz. Yoruma YAZILIM yazın."
       },
       "konu": "R5_digipark-hikayesi"
+    },
+    {
+      "id": "2026-12-19-hikaye",
+      "tarih": "2026-12-19",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-19_hikaye_digipark.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
+    },
+    {
+      "id": "2026-12-19-gonderi",
+      "tarih": "2026-12-19",
+      "saat": "13:30",
+      "tur": "IMAGE",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-19_gonderi_surec.jpg"
+      ],
+      "aciklama": "Bir projeye böyle başlıyoruz 👇\n\n1️⃣ Dinleriz: işleyişinizi ve sorunu yerinde öğreniriz\n2️⃣ Gösteririz: kısa sürede tıklanabilir bir ilk sürüm\n3️⃣ Birlikte deneriz: ekibinizle gerçek işte test\n4️⃣ Yanınızdayız: kurulum, eğitim ve destek\n\nÜcretsiz ön görüşme için yoruma TEKLİF yazın ya da profildeki WhatsApp linkine dokunun.\n\n#özelyazılım #yapayzeka #reklamfilmi #dijitalajans #işletme",
+      "durum": "beklemede"
+    },
+    {
+      "id": "2026-12-20-hikaye",
+      "tarih": "2026-12-20",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-20_hikaye_teklif.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
     }
   ]
 }
