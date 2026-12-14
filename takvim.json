@@ -165,7 +165,8 @@
         "2026-12-14_2026-12-20/2026-12-15_hikaye_ajan.jpg"
       ],
       "aciklama": "",
-      "durum": "onayli"
+      "durum": "onayli",
+      "one_cikan": "Yapay Zekâ"
     },
     {
       "id": "2026-12-15-karusel",
@@ -210,7 +211,8 @@
         "2026-12-14_2026-12-20/2026-12-16_hikaye_reklam.jpg"
       ],
       "aciklama": "",
-      "durum": "onayli"
+      "durum": "onayli",
+      "one_cikan": "Reklam"
     },
     {
       "id": "2026-12-16-reel",
@@ -284,7 +286,8 @@
         "2026-12-14_2026-12-20/2026-12-18_hikaye_yazilim.jpg"
       ],
       "aciklama": "",
-      "durum": "onayli"
+      "durum": "onayli",
+      "one_cikan": "Yazılım"
     },
     {
       "id": "2026-12-18-reel",
@@ -313,7 +316,8 @@
         "2026-12-14_2026-12-20/2026-12-19_hikaye_digipark.jpg"
       ],
       "aciklama": "",
-      "durum": "onayli"
+      "durum": "onayli",
+      "one_cikan": "Biz"
     },
     {
       "id": "2026-12-19-gonderi",
@@ -335,7 +339,8 @@
         "2026-12-14_2026-12-20/2026-12-20_hikaye_teklif.jpg"
       ],
       "aciklama": "",
-      "durum": "onayli"
+      "durum": "onayli",
+      "one_cikan": "İletişim"
     },
     {
       "id": "2026-12-21-reel",
