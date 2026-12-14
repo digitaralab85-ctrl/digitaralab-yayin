@@ -105,12 +105,76 @@ def yayinla(o, deneme_sayisi=3):
             time.sleep(30)
     else:
         raise OnceHata(str(son))
-    mid = graph("POST", f"{IG_ID}/media_publish", creation_id=cid)["id"]
+    o["konteyner"] = cid
+    mid = yayinla_tekrarli(o, cid)
     try:
         link = graph("GET", mid, fields="permalink").get("permalink", "")
     except Exception:
         link = ""
     return mid, link
+
+
+def gecici_mi(e):
+    """Meta'nın 'sonra tekrar deneyin' dediği geçici sunucu hataları."""
+    m = str(e)
+    return ('"is_transient":true' in m or "HTTP 500" in m or "HTTP 502" in m
+            or "HTTP 503" in m or '"code":2,' in m or '"code":1,' in m or "timed out" in m)
+
+
+def zaten_yayinlandi(o, cid=None):
+    """Önceki bir denemede yayınlanmış mı? Çift paylaşımı önlemek için kontrol eder.
+    Medya id'sini döndürür; yayınlanmamışsa None."""
+    if cid:
+        try:
+            d = graph("GET", cid, fields="status_code")
+            if d.get("status_code") != "PUBLISHED":
+                return None
+        except Exception as e:
+            log(f"   Konteyner durumu okunamadı: {str(e)[:200]}")
+    # Planlanan saatten sonra paylaşılmış aynı türde bir gönderi var mı?
+    zaman = datetime.fromisoformat(f"{o['tarih']}T{o['saat']}").replace(tzinfo=IST) - timedelta(minutes=5)
+    kenar = "stories" if o["tur"] == "STORIES" else "media"
+    try:
+        liste = graph("GET", f"{IG_ID}/{kenar}", fields="id,timestamp,media_product_type", limit=10).get("data", [])
+    except Exception as e:
+        log(f"   Paylaşım listesi okunamadı: {str(e)[:200]}")
+        return None
+    for m in liste:
+        try:
+            t = datetime.strptime(m.get("timestamp", ""), "%Y-%m-%dT%H:%M:%S%z")
+        except ValueError:
+            continue
+        if t < zaman:
+            continue
+        if o["tur"] == "REELS" and m.get("media_product_type") != "REELS":
+            continue
+        return m["id"]
+    return None
+
+
+class GeciciYayinHata(RuntimeError):
+    """media_publish geçici hatayla bitti; sonraki kontrolde önce 'yayınlandı mı' bakılıp tekrar denenir."""
+
+
+def yayinla_tekrarli(o, cid, deneme_sayisi=5):
+    """media_publish'i geçici hatalarda bekleyerek tekrar dener; her denemeden önce
+    konteynerin zaten yayınlanıp yayınlanmadığına bakar (çift paylaşım olmaz)."""
+    son = None
+    for d in range(deneme_sayisi):
+        if d:
+            mid = zaten_yayinlandi(o, cid)
+            if mid:
+                log("   Önceki deneme aslında yayınlamış; tekrar paylaşılmıyor.")
+                return mid
+        try:
+            return graph("POST", f"{IG_ID}/media_publish", creation_id=cid)["id"]
+        except Exception as e:
+            son = e
+            if not gecici_mi(e):
+                raise
+            log(f"   Yayın denemesi {d+1}/{deneme_sayisi} geçici hata: {str(e)[:300]}")
+            time.sleep(30 * (d + 1))
+    raise GeciciYayinHata(str(son))
 
 
 def konteyner_hazirla(o):
@@ -241,7 +305,24 @@ def main():
             log("   (kuru çalışma: yayınlanmadı)")
             continue
         try:
+            if o.get("yayin_kontrol"):
+                mid = zaten_yayinlandi(o, o.get("konteyner"))
+                if mid:
+                    log("   Önceki çalışmada yayınlanmış; tekrar paylaşılmıyor.")
+                    try:
+                        link = graph("GET", mid, fields="permalink").get("permalink", "")
+                    except Exception:
+                        link = ""
+                    o.pop("yayin_kontrol", None)
+                    o["durum"] = "yayinlandi"
+                    o["medya_id"] = mid
+                    o["link"] = link
+                    o["yayin_zamani"] = datetime.now(IST).strftime("%Y-%m-%d %H:%M")
+                    degisti = True
+                    continue
             mid, link = yayinla(o)
+            o.pop("yayin_kontrol", None)
+            o.pop("hata", None)
             o["durum"] = "yayinlandi"
             o["medya_id"] = mid
             o["link"] = link
@@ -256,6 +337,15 @@ def main():
                 o["durum"] = "hata"
             log(f"::error::{o['id']} yayınlanamadı (çalışma {o['deneme']}/3, yayın öncesi; "
                 f"{'bir sonraki kontrolde tekrar denenecek' if o['durum'] != 'hata' else 'vazgeçildi'}): {e}")
+            hata = True
+        except GeciciYayinHata as e:
+            o["deneme"] = o.get("deneme", 0) + 1
+            o["hata"] = str(e)[:500]
+            o["yayin_kontrol"] = True
+            if o["deneme"] >= 3:
+                o["durum"] = "hata"
+            log(f"::error::{o['id']} Instagram geçici hata verdi (çalışma {o['deneme']}/3; "
+                f"{'sonraki kontrolde önce yayınlanıp yayınlanmadığına bakılıp tekrar denenecek' if o['durum'] != 'hata' else 'vazgeçildi'}): {e}")
             hata = True
         except Exception as e:
             o["durum"] = "hata"
