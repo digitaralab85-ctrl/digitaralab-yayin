@@ -134,10 +134,9 @@
         "2026-12-14_2026-12-20/2026-12-14_hikaye_soru.jpg"
       ],
       "aciklama": "",
-      "durum": "onayli",
+      "durum": "hata",
       "deneme": 1,
-      "hata": "POST https://graph.facebook.com/17841444921867198/media_publish -> HTTP 500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"A8ny0pdCSM0PP4XURkNG0e8\"}}",
-      "yayin_kontrol": true
+      "hata": "POST https://graph.facebook.com/17841444921867198/media_publish -> HTTP 500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"A8ny0pdCSM0PP4XURkNG0e8\"}}"
     },
     {
       "id": "2026-12-14-reel",
