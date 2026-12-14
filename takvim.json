@@ -134,7 +134,9 @@
         "2026-12-14_2026-12-20/2026-12-14_hikaye_soru.jpg"
       ],
       "aciklama": "",
-      "durum": "onayli"
+      "durum": "onayli",
+      "deneme": 1,
+      "hata": "POST https://graph.facebook.com/17841444921867198/media -> HTTP 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"A2_ke6c_n7LT1L930noGRxp\"}}"
     },
     {
       "id": "2026-12-14-reel",
