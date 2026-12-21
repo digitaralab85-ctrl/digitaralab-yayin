@@ -417,6 +417,17 @@
       "konu": "R6_verileriniz-konussun"
     },
     {
+      "id": "2026-12-22-hikaye",
+      "tarih": "2026-12-22",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-21_2026-12-27/2026-12-22_hikaye.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
+    },
+    {
       "id": "2026-12-22-reel",
       "tarih": "2026-12-22",
       "saat": "13:30",
@@ -433,6 +444,34 @@
         "metin": "Mağazanızda bir ürün satıldığı anda stoğunuz kendiliğinden güncellensin. Tablette, telefonda ve bilgisayarda aynı rakam. Mağazanıza özel yazılım için yoruma YAZILIM yazın."
       },
       "konu": "R7_magazada-stok"
+    },
+    {
+      "id": "2026-12-23-hikaye",
+      "tarih": "2026-12-23",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-21_2026-12-27/2026-12-23_hikaye.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
+    },
+    {
+      "id": "2026-12-23-karusel",
+      "tarih": "2026-12-23",
+      "saat": "10:30",
+      "tur": "CAROUSEL",
+      "dosyalar": [
+        "2026-12-21_2026-12-27/2026-12-23_karusel_reklam_1.jpg",
+        "2026-12-21_2026-12-27/2026-12-23_karusel_reklam_2.jpg",
+        "2026-12-21_2026-12-27/2026-12-23_karusel_reklam_3.jpg",
+        "2026-12-21_2026-12-27/2026-12-23_karusel_reklam_4.jpg",
+        "2026-12-21_2026-12-27/2026-12-23_karusel_reklam_5.jpg",
+        "2026-12-21_2026-12-27/2026-12-23_karusel_reklam_6.jpg",
+        "2026-12-21_2026-12-27/2026-12-23_karusel_reklam_7.jpg"
+      ],
+      "aciklama": "Bir reklam filmi nasıl hazırlanır? 🎬\n\n1️⃣ Dinleriz: marka, müşteri, tek mesaj\n2️⃣ Senaryo ve görsel plan\n3️⃣ Çekim ya da yapay zekâ destekli görüntü\n4️⃣ Seslendirme, müzik ve kurgu\n5️⃣ Reels, hikâye, YouTube için ayrı ayrı teslim\n\nMarkanıza özel reklam filmi için yoruma REKLAM yazın.\n\n#reklamfilmi #videoprodüksiyon #reels #marka #yapayzeka",
+      "durum": "beklemede"
     },
     {
       "id": "2026-12-23-reel",
@@ -453,6 +492,33 @@
       "konu": "R8_reklama-ses"
     },
     {
+      "id": "2026-12-24-hikaye",
+      "tarih": "2026-12-24",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-21_2026-12-27/2026-12-24_hikaye.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
+    },
+    {
+      "id": "2026-12-24-karusel",
+      "tarih": "2026-12-24",
+      "saat": "10:30",
+      "tur": "CAROUSEL",
+      "dosyalar": [
+        "2026-12-21_2026-12-27/2026-12-24_karusel_ajan-sorular_1.jpg",
+        "2026-12-21_2026-12-27/2026-12-24_karusel_ajan-sorular_2.jpg",
+        "2026-12-21_2026-12-27/2026-12-24_karusel_ajan-sorular_3.jpg",
+        "2026-12-21_2026-12-27/2026-12-24_karusel_ajan-sorular_4.jpg",
+        "2026-12-21_2026-12-27/2026-12-24_karusel_ajan-sorular_5.jpg",
+        "2026-12-21_2026-12-27/2026-12-24_karusel_ajan-sorular_6.jpg"
+      ],
+      "aciklama": "İşinizi yapay zekâya devretmeden önce 4 soru 🤖\n\n1️⃣ Hangi iş her gün tekrar ediyor?\n2️⃣ Hangi bilgilere ihtiyaç var?\n3️⃣ Son kararı kim veriyor?\n4️⃣ Faydayı nasıl ölçeceğiz?\n\nClaude, ChatGPT ya da size uygun olan: seçimi birlikte yaparız, son karar hep sizde kalır.\n\nBu soruları birlikte cevaplamak için yoruma AJAN yazın.\n\n#yapayzeka #yapayzekaajanı #otomasyon #işletme #verimlilik",
+      "durum": "beklemede"
+    },
+    {
       "id": "2026-12-24-reel",
       "tarih": "2026-12-24",
       "saat": "13:30",
@@ -471,6 +537,17 @@
       "konu": "R9_depoda-stok"
     },
     {
+      "id": "2026-12-25-hikaye",
+      "tarih": "2026-12-25",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-21_2026-12-27/2026-12-25_hikaye.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
+    },
+    {
       "id": "2026-12-25-reel",
       "tarih": "2026-12-25",
       "saat": "13:30",
@@ -487,6 +564,39 @@
         "metin": "Garsonun aldığı sipariş saniyesinde mutfak ekranına düşsün. Fiş kaybolmaz, sipariş karışmaz. Restoranınıza özel sistem için yoruma YAZILIM yazın."
       },
       "konu": "R10_mutfaga-siparis"
+    },
+    {
+      "id": "2026-12-26-hikaye",
+      "tarih": "2026-12-26",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-21_2026-12-27/2026-12-26_hikaye.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
+    },
+    {
+      "id": "2026-12-26-gonderi",
+      "tarih": "2026-12-26",
+      "saat": "13:30",
+      "tur": "IMAGE",
+      "dosyalar": [
+        "2026-12-21_2026-12-27/2026-12-26_gonderi_2027.jpg"
+      ],
+      "aciklama": "2027 planınızda bunlar var mı? ✅\n\n✔️ Her gün tekrar eden işleri otomatiğe almak\n✔️ Müşteri ve sipariş takibini tek ekrana toplamak\n✔️ Reklam videosu ve Reels\n✔️ Ekibinize yapay zekâ eğitimi\n\nOcak'ta başlamak için şimdi konuşalım. Yoruma TEKLİF yazın ya da profildeki WhatsApp linkine dokunun.\n\n#yeniyıl #dijitaldönüşüm #özelyazılım #yapayzeka #işletme",
+      "durum": "beklemede"
+    },
+    {
+      "id": "2026-12-27-hikaye",
+      "tarih": "2026-12-27",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-21_2026-12-27/2026-12-27_hikaye.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
     }
   ]
 }
