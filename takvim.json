@@ -700,6 +700,24 @@
       "konu": "R16_deniz-yapay-zeka-calisan"
     },
     {
+      "id": "2026-12-30-reel",
+      "tarih": "2026-12-30",
+      "saat": "19:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/R13_kahve-reklami_sesli.mp4"
+      ],
+      "kapak": "2026-12-28_2027-01-03/R13_kahve-reklami_kapak.jpg",
+      "aciklama": "Ürününüz iştah açsın ☕\n\nBir fincan kahve bile doğru çekildiğinde satar. Ürününüze özel kısa reklam filmini senaryodan kurguya biz hazırlıyoruz.\n\nYoruma REKLAM yazın, örneklerimizi gönderelim.\n\n#reklamfilmi #ürünçekimi #türkkahvesi #marka #reels",
+      "durum": "onayli",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "05_soft-jazz-ingenuity.mp3",
+        "metin": "Bir fincan kahve bile doğru çekildiğinde satar. Ürününüze özel kısa reklam filmini senaryodan kurguya biz hazırlıyoruz. Yoruma REKLAM yazın."
+      },
+      "konu": "R13_kahve-reklami"
+    },
+    {
       "id": "2026-12-31-reel",
       "tarih": "2026-12-31",
       "saat": "13:30",
@@ -734,24 +752,6 @@
         "metin": "Hangi sipariş hangi aşamada? Atölyenize özel üretim ekranıyla herkes aynı planı görür, teslim tarihi kaçmaz. Yoruma YAZILIM yazın."
       },
       "konu": "R15_atolye-tek-ekran"
-    },
-    {
-      "id": "2027-01-03-reel",
-      "tarih": "2027-01-03",
-      "saat": "13:30",
-      "tur": "REELS",
-      "dosyalar": [
-        "2026-12-28_2027-01-03/R13_kahve-reklami_sesli.mp4"
-      ],
-      "kapak": "2026-12-28_2027-01-03/R13_kahve-reklami_kapak.jpg",
-      "aciklama": "Ürününüz iştah açsın ☕\n\nBir fincan kahve bile doğru çekildiğinde satar. Ürününüze özel kısa reklam filmini senaryodan kurguya biz hazırlıyoruz.\n\nYoruma REKLAM yazın, örneklerimizi gönderelim.\n\n#reklamfilmi #ürünçekimi #türkkahvesi #marka #reels",
-      "durum": "onayli",
-      "seslendirme": {
-        "ses": "Charon",
-        "muzik": "05_soft-jazz-ingenuity.mp3",
-        "metin": "Bir fincan kahve bile doğru çekildiğinde satar. Ürününüze özel kısa reklam filmini senaryodan kurguya biz hazırlıyoruz. Yoruma REKLAM yazın."
-      },
-      "konu": "R13_kahve-reklami"
     }
   ]
 }
