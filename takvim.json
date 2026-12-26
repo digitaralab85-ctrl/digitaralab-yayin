@@ -687,22 +687,17 @@
       "konu": "R12_emlakta-musteri"
     },
     {
-      "id": "2026-12-30-reel",
+      "id": "2026-12-30-reel-deniz",
       "tarih": "2026-12-30",
       "saat": "13:30",
       "tur": "REELS",
       "dosyalar": [
-        "2026-12-28_2027-01-03/R13_kahve-reklami_sesli.mp4"
+        "2026-12-28_2027-01-03/R16_deniz-yapay-zeka-calisan.mp4"
       ],
-      "kapak": "2026-12-28_2027-01-03/R13_kahve-reklami_kapak.jpg",
-      "aciklama": "Ürününüz iştah açsın ☕\n\nBir fincan kahve bile doğru çekildiğinde satar. Ürününüze özel kısa reklam filmini senaryodan kurguya biz hazırlıyoruz.\n\nYoruma REKLAM yazın, örneklerimizi gönderelim.\n\n#reklamfilmi #ürünçekimi #türkkahvesi #marka #reels",
+      "kapak": "2026-12-28_2027-01-03/R16_deniz-yapay-zeka-calisan_kapak.jpg",
+      "aciklama": "Tanışın: Deniz 👋\n\nİzin almıyor, hasta olmuyor, yılbaşı ikramiyesi bile istemiyor. Teklif, rapor, e-posta... Yapay zekâ ajanı ekibinizin yorulmayan çalışma arkadaşı olur, son kararı yine siz verirsiniz.\n\nEkibinize bir Deniz katalım mı? Yoruma AJAN yazın.\n\n#yapayzeka #yapayzekaajanı #ofis #işletme #yılbaşı",
       "durum": "onayli",
-      "seslendirme": {
-        "ses": "Charon",
-        "muzik": "05_soft-jazz-ingenuity.mp3",
-        "metin": "Bir fincan kahve bile doğru çekildiğinde satar. Ürününüze özel kısa reklam filmini senaryodan kurguya biz hazırlıyoruz. Yoruma REKLAM yazın."
-      },
-      "konu": "R13_kahve-reklami"
+      "konu": "R16_deniz-yapay-zeka-calisan"
     },
     {
       "id": "2026-12-31-reel",
@@ -739,6 +734,24 @@
         "metin": "Hangi sipariş hangi aşamada? Atölyenize özel üretim ekranıyla herkes aynı planı görür, teslim tarihi kaçmaz. Yoruma YAZILIM yazın."
       },
       "konu": "R15_atolye-tek-ekran"
+    },
+    {
+      "id": "2027-01-03-reel",
+      "tarih": "2027-01-03",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/R13_kahve-reklami_sesli.mp4"
+      ],
+      "kapak": "2026-12-28_2027-01-03/R13_kahve-reklami_kapak.jpg",
+      "aciklama": "Ürününüz iştah açsın ☕\n\nBir fincan kahve bile doğru çekildiğinde satar. Ürününüze özel kısa reklam filmini senaryodan kurguya biz hazırlıyoruz.\n\nYoruma REKLAM yazın, örneklerimizi gönderelim.\n\n#reklamfilmi #ürünçekimi #türkkahvesi #marka #reels",
+      "durum": "onayli",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "05_soft-jazz-ingenuity.mp3",
+        "metin": "Bir fincan kahve bile doğru çekildiğinde satar. Ürününüze özel kısa reklam filmini senaryodan kurguya biz hazırlıyoruz. Yoruma REKLAM yazın."
+      },
+      "konu": "R13_kahve-reklami"
     }
   ]
 }
