@@ -655,6 +655,35 @@
       "yayin_zamani": "2026-12-27 09:01"
     },
     {
+      "id": "2026-12-28-hikaye",
+      "tarih": "2026-12-28",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-28_hikaye.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
+    },
+    {
+      "id": "2026-12-28-karusel",
+      "tarih": "2026-12-28",
+      "saat": "10:30",
+      "tur": "CAROUSEL",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-28_karusel_aliskanlik_1.jpg",
+        "2026-12-28_2027-01-03/2026-12-28_karusel_aliskanlik_2.jpg",
+        "2026-12-28_2027-01-03/2026-12-28_karusel_aliskanlik_3.jpg",
+        "2026-12-28_2027-01-03/2026-12-28_karusel_aliskanlik_4.jpg",
+        "2026-12-28_2027-01-03/2026-12-28_karusel_aliskanlik_5.jpg",
+        "2026-12-28_2027-01-03/2026-12-28_karusel_aliskanlik_6.jpg",
+        "2026-12-28_2027-01-03/2026-12-28_karusel_aliskanlik_7.jpg"
+      ],
+      "aciklama": "2027'de bırakmanız gereken 5 iş alışkanlığı 👇\n\n1️⃣ Excel'e elle veri girmek\n2️⃣ Aynı e-postayı tekrar tekrar yazmak\n3️⃣ Siparişi kâğıda yazmak\n4️⃣ Stoğu elle saymak\n5️⃣ Müşteriyi akılda tutmak\n\nHer biri yazılım ya da bir yapay zekâ ajanıyla çözülebiliyor. Hangisinden başlamak istersiniz? Yoruma AJAN yazın, ilk adımı birlikte atalım.\n\n#yapayzeka #verimlilik #işletme #2027 #dijitaldönüşüm",
+      "durum": "beklemede",
+      "konu": "2027'de bırakılacak 5 alışkanlık"
+    },
+    {
       "id": "2026-12-28-reel",
       "tarih": "2026-12-28",
       "saat": "13:30",
@@ -673,6 +702,34 @@
       "konu": "R11_kuaforde-randevu"
     },
     {
+      "id": "2026-12-29-hikaye",
+      "tarih": "2026-12-29",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-29_hikaye.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
+    },
+    {
+      "id": "2026-12-29-karusel",
+      "tarih": "2026-12-29",
+      "saat": "10:30",
+      "tur": "CAROUSEL",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-29_karusel_reels_1.jpg",
+        "2026-12-28_2027-01-03/2026-12-29_karusel_reels_2.jpg",
+        "2026-12-28_2027-01-03/2026-12-29_karusel_reels_3.jpg",
+        "2026-12-28_2027-01-03/2026-12-29_karusel_reels_4.jpg",
+        "2026-12-28_2027-01-03/2026-12-29_karusel_reels_5.jpg",
+        "2026-12-28_2027-01-03/2026-12-29_karusel_reels_6.jpg"
+      ],
+      "aciklama": "İşletmeniz için 4 Reels fikri 🎬\n\n🎥 Perde arkası\n🔁 Önce / sonra\n💬 Müşterinin sorusuna cevap\n🧑 Bir karakter, bir hikâye\n\nKaydedin, ilk videonuzu bu hafta çekin. Senaryodan kurguya biz hazırlayalım derseniz yoruma REKLAM yazın.\n\n#reels #instagramipuçları #reklamfilmi #işletme #sosyalmedya",
+      "durum": "beklemede",
+      "konu": "İşletmeniz için 4 Reels fikri"
+    },
+    {
       "id": "2026-12-29-reel",
       "tarih": "2026-12-29",
       "saat": "13:30",
@@ -689,6 +746,17 @@
         "metin": "Hangi müşteri hangi daireyi aradı, kime dönüş yapılacak? Yapay zekâ ajanı müşteri listenizi takip eder ve uygun ilanı eşleştirir. Yoruma AJAN yazın."
       },
       "konu": "R12_emlakta-musteri"
+    },
+    {
+      "id": "2026-12-30-hikaye",
+      "tarih": "2026-12-30",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-30_hikaye.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
     },
     {
       "id": "2026-12-30-reel-deniz",
@@ -722,6 +790,17 @@
       "konu": "R13_kahve-reklami"
     },
     {
+      "id": "2026-12-31-hikaye",
+      "tarih": "2026-12-31",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-31_hikaye.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
+    },
+    {
       "id": "2026-12-31-reel",
       "tarih": "2026-12-31",
       "saat": "13:30",
@@ -740,6 +819,17 @@
       "konu": "R14_eticarette-ajan"
     },
     {
+      "id": "2027-01-01-hikaye",
+      "tarih": "2027-01-01",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2027-01-01_hikaye.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
+    },
+    {
       "id": "2027-01-01-reel",
       "tarih": "2027-01-01",
       "saat": "13:30",
@@ -756,6 +846,40 @@
         "metin": "Hangi sipariş hangi aşamada? Atölyenize özel üretim ekranıyla herkes aynı planı görür, teslim tarihi kaçmaz. Yoruma YAZILIM yazın."
       },
       "konu": "R15_atolye-tek-ekran"
+    },
+    {
+      "id": "2027-01-02-hikaye",
+      "tarih": "2027-01-02",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2027-01-02_hikaye.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
+    },
+    {
+      "id": "2027-01-02-gonderi",
+      "tarih": "2027-01-02",
+      "saat": "13:30",
+      "tur": "IMAGE",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2027-01-02_gonderi_soru.jpg"
+      ],
+      "aciklama": "2027'nin ilk sorusu 🤔\n\nBu yıl hangi işi artık kendiniz yapmak istemiyorsunuz?\n\nYorumlara yazın. En çok yazılan işi bir Reels'te nasıl çözüleceğini göstereceğiz.\n\n#yapayzeka #işletme #verimlilik #2027 #girişimci",
+      "durum": "beklemede",
+      "konu": "2027'nin ilk sorusu"
+    },
+    {
+      "id": "2027-01-03-hikaye",
+      "tarih": "2027-01-03",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2027-01-03_hikaye.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
     }
   ]
 }
