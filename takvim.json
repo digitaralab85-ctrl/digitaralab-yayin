@@ -830,6 +830,29 @@
       "durum": "onayli"
     },
     {
+      "id": "2027-01-01-gonderi-2027",
+      "tarih": "2027-01-01",
+      "saat": "10:30",
+      "tur": "IMAGE",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2027-01-01_gonderi_2027.jpg"
+      ],
+      "aciklama": "Hoş geldin 2027 ✨\n\nYeni yılınız sağlık, huzur ve güzel işlerle dolu olsun. 2026'da bizi takip eden, yorum yazan, birlikte iş yaptığımız herkese teşekkür ederiz.\n\nMutlu yıllar!\nDigitaraLab ekibi 💜\n\n#mutluyıllar #2027 #yeniyıl #hoşgeldin2027 #digitaralab",
+      "durum": "beklemede",
+      "konu": "Hoş geldin 2027"
+    },
+    {
+      "id": "2027-01-01-hikaye-2027",
+      "tarih": "2027-01-01",
+      "saat": "10:30",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2027-01-01_hikaye_2027.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede"
+    },
+    {
       "id": "2027-01-01-reel",
       "tarih": "2027-01-01",
       "saat": "13:30",
