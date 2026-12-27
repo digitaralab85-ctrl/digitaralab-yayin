@@ -880,6 +880,84 @@
       ],
       "aciklama": "",
       "durum": "onayli"
+    },
+    {
+      "id": "2027-01-04-reel-R17",
+      "tarih": "2027-01-04",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2027-01-04_2027-01-10/R17_kagit-rulo.mp4"
+      ],
+      "kapak": "2027-01-04_2027-01-10/R17_kagit-rulo_kapak.jpg",
+      "aciklama": "Müşteri listemiz... hâlâ arıyorum 📜\n\n“Geçen ay ne almıştım?” sorusu bir dakikada cevaplanmalı, bir günde değil. Müşteri ve satış geçmişinizi tek ekranda tutan yazılımı işinize göre yapıyoruz.\n\nSizin listeniz de yerlere mi seriliyor? Yoruma YAZILIM yazın.\n\n#yazılım #müşteritakibi #esnaf #işletme #dijitaldönüşüm",
+      "durum": "beklemede",
+      "konu": "R17_kagit-rulo"
+    },
+    {
+      "id": "2027-01-05-reel-R18",
+      "tarih": "2027-01-05",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2027-01-04_2027-01-10/R18_simit-yildizi.mp4"
+      ],
+      "kapak": "2027-01-04_2027-01-10/R18_simit-yildizi_kapak.jpg",
+      "aciklama": "Kırk yıldır aynı tarif. Kimse bilmiyordu 🥯\n\nİyi ürün kendini anlatmaz, onu doğru anlatmak gerekir. Ürününüze özel kısa reklam filmini senaryodan kurguya biz hazırlıyoruz.\n\nÜrününüz de yıldız olmayı mı bekliyor? Yoruma REKLAM yazın.\n\n#reklamfilmi #simit #marka #reels #işletme",
+      "durum": "beklemede",
+      "konu": "R18_simit-yildizi"
+    },
+    {
+      "id": "2027-01-06-reel-R19",
+      "tarih": "2027-01-06",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2027-01-04_2027-01-10/R19_deniz-gece-03.mp4"
+      ],
+      "kapak": "2027-01-04_2027-01-10/R19_deniz-gece-03_kapak.jpg",
+      "aciklama": "Gece mesaisini kim yapıyor? 🌙\n\nSaat 03:00'te gelen “siparişim nerede?” mesajı sabahı beklemesin. Yapay zekâ ajanı müşteri sorularına ilk yanıtı anında verir, siz sabah sadece sonucu görürsünüz.\n\nGece gelen mesajlarınızı kim cevaplıyor? Yoruma AJAN yazın.\n\n#yapayzeka #yapayzekaajanı #müşterihizmetleri #eticaret #işletme",
+      "durum": "beklemede",
+      "konu": "R19_deniz-gece-03"
+    },
+    {
+      "id": "2027-01-06-reel-R20",
+      "tarih": "2027-01-06",
+      "saat": "19:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2027-01-04_2027-01-10/R20_servis-dedektifi.mp4"
+      ],
+      "kapak": "2027-01-04_2027-01-10/R20_servis-dedektifi_kapak.jpg",
+      "aciklama": "Beyaz araba. Sahibi kim? 🔍\n\nHangi araç kimin, ne işlem yapılacak, ne zaman teslim? Servisinize özel takip sistemiyle dedektifliğe gerek kalmaz, müşteriye mesaj da kendiliğinden gider.\n\nİşletmenizde de dedektif mi lazım? Yoruma YAZILIM yazın.\n\n#otoservis #yazılım #müşteritakibi #işletme #esnaf",
+      "durum": "beklemede",
+      "konu": "R20_servis-dedektifi"
+    },
+    {
+      "id": "2027-01-07-reel-R21",
+      "tarih": "2027-01-07",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2027-01-04_2027-01-10/R21_teklif-yasli.mp4"
+      ],
+      "kapak": "2027-01-04_2027-01-10/R21_teklif-yasli_kapak.jpg",
+      "aciklama": "Teklif istedi... torunu evlendi 👴\n\nFiyat soran müşteri günlerce beklememeli. Yapay zekâ teklif taslağını dakikalar içinde hazırlar, siz kontrol edip onaylarsınız.\n\nTeklifleriniz kaç günde çıkıyor? Yoruma TEKLİF yazın.\n\n#teklif #yapayzeka #satış #işletme #verimlilik",
+      "durum": "beklemede",
+      "konu": "R21_teklif-yasli"
+    },
+    {
+      "id": "2027-01-08-reel-R22",
+      "tarih": "2027-01-08",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2027-01-04_2027-01-10/R22_fatura-kari.mp4"
+      ],
+      "kapak": "2027-01-04_2027-01-10/R22_fatura-kari_kapak.jpg",
+      "aciklama": "Ay sonu. Yine faturalar yağıyor ❄️\n\nFaturaları ayırmak, listelemek, kontrole hazırlamak... Yapay zekâ ajanı ayıklar, son kontrol sizde kalır.\n\nAy sonunuz da böyle mi geçiyor? Yoruma AJAN yazın.\n\n#muhasebe #malimüşavir #yapayzeka #fatura #işletme",
+      "durum": "beklemede",
+      "konu": "R22_fatura-kari"
     }
   ]
 }
