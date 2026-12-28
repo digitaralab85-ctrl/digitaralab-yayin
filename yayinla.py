@@ -185,7 +185,17 @@ def konteyner_hazirla(o):
         p = dict(media_type="REELS", caption=aciklama, share_to_feed="true")
         if o.get("kapak"):
             p["cover_url"] = medya_url(o["kapak"])
-        cid = video_yukle(dosyalar[0], **p)
+        if o.get("yapay_zeka"):
+            # Instagram "Yapay zekâ bilgisi" etiketi. Parametre reddedilirse etiketsiz devam edilir;
+            # videonun içinde zaten "Yapay zekâ ile üretilmiştir" ibaresi var.
+            try:
+                cid = video_yukle(dosyalar[0], is_ai_generated="true", **p)
+                log("   Yapay zekâ etiketi eklendi.")
+            except Exception as e:
+                log(f"   Yapay zekâ etiketi kabul edilmedi, etiketsiz deneniyor: {str(e)[:200]}")
+                cid = video_yukle(dosyalar[0], **p)
+        else:
+            cid = video_yukle(dosyalar[0], **p)
     elif tur == "STORIES":
         if dosyalar[0].lower().endswith(".mp4"):
             cid = video_yukle(dosyalar[0], media_type="STORIES")
