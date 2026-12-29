@@ -759,14 +759,18 @@
       ],
       "kapak": "2026-12-28_2027-01-03/R12_emlakta-musteri_kapak.jpg",
       "aciklama": "Her müşteri doğru ilanla buluşsun 🏠\n\nHangi müşteri hangi daireyi aradı, kime dönüş yapılacak? Yapay zekâ ajanı müşteri listenizi takip eder, uygun ilanı eşleştirir; son kararı siz verirsiniz.\n\nYoruma AJAN yazın, ofisinize nasıl uyarlanır anlatalım.\n\n#emlak #gayrimenkul #yapayzeka #müşteritakibi #işletme",
-      "durum": "onayli",
+      "durum": "yayinlandi",
       "seslendirme": {
         "ses": "Charon",
         "muzik": "02_background-music.mp3",
         "metin": "Hangi müşteri hangi daireyi aradı, kime dönüş yapılacak? Yapay zekâ ajanı müşteri listenizi takip eder ve uygun ilanı eşleştirir. Yoruma AJAN yazın."
       },
       "konu": "R12_emlakta-musteri",
-      "yapay_zeka": true
+      "yapay_zeka": true,
+      "konteyner": "18098123663497396",
+      "medya_id": "18119057903146814",
+      "link": "https://www.instagram.com/reel/Dhh3iprPjYr/",
+      "yayin_zamani": "2026-12-29 13:31"
     },
     {
       "id": "2026-12-30-hikaye",
