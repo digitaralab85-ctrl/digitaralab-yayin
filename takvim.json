@@ -853,14 +853,18 @@
       ],
       "kapak": "2026-12-28_2027-01-03/R14_eticarette-ajan_kapak.jpg",
       "aciklama": "Siz paketleyin, mesajlara ajan baksın 📦\n\nSiparişleri hazırlarken müşteri soruları birikmesin. Yapay zekâ ajanı kargo ve ürün sorularına ilk yanıtı hazırlar, siz onaylarsınız.\n\nYoruma AJAN yazın.\n\n#eticaret #yapayzeka #müşterihizmetleri #elyapımı #işletme",
-      "durum": "onayli",
+      "durum": "yayinlandi",
       "seslendirme": {
         "ses": "Kore",
         "muzik": "04_grace-under-pressure.mp3",
         "metin": "Siz siparişleri hazırlarken müşteri soruları birikmesin. Yapay zekâ ajanı kargo ve ürün sorularına ilk yanıtı hazırlar, siz onaylarsınız. Yoruma AJAN yazın."
       },
       "konu": "R14_eticarette-ajan",
-      "yapay_zeka": true
+      "yapay_zeka": true,
+      "konteyner": "18098366456497396",
+      "medya_id": "17988654866905213",
+      "link": "https://www.instagram.com/reel/DhnBHzETBU_/",
+      "yayin_zamani": "2026-12-31 13:31"
     },
     {
       "id": "2027-01-01-hikaye",
